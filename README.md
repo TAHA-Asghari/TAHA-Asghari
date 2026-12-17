@@ -26,7 +26,7 @@ Results-driven **Software Engineer** specializing in architecting resilient back
   - Software Engineer at **Stat4Value** (Italy)
   - Researcher & Software Engineer at **University of Padua** (Italy)
 - 🎓 **Education:** 
-  - **M.Sc. in Computer Engineering — Artificial Intelligence** | *University of Genoa* (2023 – Present)
+  - **M.Sc. in Computer Engineering — Artificial Intelligence** | *University of Genoa* (2023 – 2026)
   - **B.Sc. in Computer Engineering** | *University of Guilan*
 - 🏛️ **Architecture & Data:** Experienced in **Hybrid Database Architectures** (leveraging **PostgreSQL** for relational ACID integrity alongside **MongoDB** for flexible, high-frequency operations) and containerizing microservice ecosystems with **Docker**.
 - 💡 **Engineering Philosophy:** *"Readable code is reliable code. Optimize for maintainability, query efficiency, and seamless user experiences through solid HCI fundamentals."*
