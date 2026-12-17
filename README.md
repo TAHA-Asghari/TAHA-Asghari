@@ -1,6 +1,6 @@
 # <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=3B82F6&center=true&vCenter=true&random=false&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Taha+Asghari;Software+Engineer+%40+Stat4Value;Researcher+%26+Software+Engineer+%40+University+of+Padua;M.Sc.+in+AI+%26+Computer+Engineering;Crafting+Scalable+%26+High-Throughput+Systems" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=3B82F6&center=true&vCenter=true&random=false&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Taha+Asghari;Software+Engineer+%40+Stat4Value;Researcher+%26+Software+Engineer+%40+Uni+of+Padua;M.Sc.+in+AI+%26+Computer+Engineering;Crafting+Scalable+%26+High-Throughput+Systems" alt="Typing SVG" />
 
 <p align="center">
   <a href="https://linkedin.com/in/taha-asghari" target="_blank">
